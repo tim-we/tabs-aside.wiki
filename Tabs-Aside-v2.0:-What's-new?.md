@@ -17,7 +17,13 @@ Restoring a session makes it an active session. Tabs Aside tracks active session
 
 You can set aside active sessions from the sidebar, from the browser action menu or via the shortcut `Shift + Alt + Q`.
 
+---
+
 ### New Tabs Aside icon
 
 The new icon supports both light and dark themes, but for the latter has to be set manually in the addon options.
 There is also an option to set it automatically (just like the native icons) but for that you have to [enable a specific browser flag](Theme-independent-icon). 
+
+### Future development
+
+See a list of planned features [here](Roadmap).
