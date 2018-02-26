@@ -1,5 +1,3 @@
-# Tabs Aside v2.0: What's new?
-
 ## New features:
 * active sessions (see below)
 * browser action badge showing the number of active sessions
