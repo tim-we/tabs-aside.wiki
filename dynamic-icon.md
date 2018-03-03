@@ -1,4 +1,4 @@
-To use the theme independent icon in Firefox you will have to enable a specific flag:
+To use the dynamic (theme independent) icon in Firefox you will have to enable a specific flag:
 
 1. go to `about:config`
 2. search for `svg.context-properties.content.enabled`
