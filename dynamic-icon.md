@@ -1,3 +1,4 @@
+This icon behaves exactly like the native icons. Unfortunately Firefox does not allow this by default.
 To use the dynamic (theme independent) icon in Firefox you will have to enable a specific flag:
 
 1. go to `about:config`
