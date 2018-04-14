@@ -4,7 +4,8 @@
 * keyboard shortcuts `Alt + Q` and `Shift + Alt + Q` (thank you @JordyScript for coming up with these)
 * loading tab content only when tab is activated (this should improve performance, especially when restoring a lot of tabs)
 * new sidebar layout
-* sidebar context menus
+  - one click session renaming
+  - sidebar context menus
 
 ## Other changes:
 * [new Tabs aside icon](#new-tabs-aside-icon) (thanks to @Pinetrax)
