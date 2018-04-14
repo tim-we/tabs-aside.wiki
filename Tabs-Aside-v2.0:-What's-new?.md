@@ -22,7 +22,7 @@ You can set aside active sessions from the sidebar, from the browser action menu
 ### New Tabs Aside icon
 
 The new icon supports both light and dark themes, but for the latter has to be set manually in the addon options.
-There is also an option to set it automatically (just like the native icons) but for that you have to [enable a specific browser flag](dynamic-icon). 
+There is also an option to set this automatically (just like the native icons) but for that you have to [enable a specific browser flag](dynamic-icon). 
 
 ### Future development
 
