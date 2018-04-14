@@ -6,7 +6,7 @@
 * new sidebar layout
 
 ## Other changes:
-* new Tabs Aside icon (thanks to @Pinetrax)
+* [new Tabs aside icon](#new-tabs-aside-icon) (thanks to @Pinetrax)
 
 ## Active Sessions:
 
