@@ -30,6 +30,12 @@ There is also an option to set this automatically (just like the native icons) b
 
 See a list of planned features [here](Roadmap).
 
+---
+
 ### What if I do not like these changes?
 
 If you prefer to use the previous version of Tabs Aside (v1.17) you can use the [legacy version](https://github.com/tim-we/tabs-aside/releases/tag/v1.17.2).
+
+### Why does this version require a new permission?
+
+The addon permission are being explained [here](Permissions-explained).
