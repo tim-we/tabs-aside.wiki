@@ -6,7 +6,8 @@
 | `menus`     | - | tab context menu    |
 | `sessions`  | Access recently closed tabs | The sessions API [1] allows to store key/value pairs per tab.<br/>Recently closed tabs are currently (as of `v2.0.*`) not being accessed by this extension. |
 
-More about addon permissions [here](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/permissions#API_permissions).
+More about addon permissions [here](https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions).
+Also here: [MDN API permissions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/permissions#API_permissions).
 
 ---
 
