@@ -1,7 +1,7 @@
 ## New features:
 * active sessions (see below)
 * browser action badge showing the number of active sessions
-* keyboard shortcuts `Alt + Q` and `Shift + Alt + Q` (thank you @JordyScript for coming up with these)
+* [keyboard shortcuts](Keyboard-shortcuts) `Alt + Q` and `Shift + Alt + Q` (thank you @JordyScript for coming up with these)
 * loading tab content only when tab is activated (this should improve performance, especially when restoring a lot of tabs)
 * new sidebar layout
   - one click session renaming
