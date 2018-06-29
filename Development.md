@@ -9,7 +9,7 @@ If you have not done this already clone the repository:
 > git clone git@github.com:tim-we/tabs-aside.git
 ```
 
-**Switch to the `typescript` branch.** This is the current development branch and will be merged into the `master` with the release of v3.
+**(!) Switch to the `typescript` branch.** This is the current development branch and will be merged into the `master` with the release of v3.
 
 ### Install dependencies
 
