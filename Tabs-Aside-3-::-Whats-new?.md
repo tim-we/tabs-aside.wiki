@@ -11,4 +11,5 @@
 
 ## Other changes
 * tab selector moved from the menu to a tab
+* added support for localization (i18n)
 * fixed a bug related to `view-source:` and privileged urls
