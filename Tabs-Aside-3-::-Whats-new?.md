@@ -8,6 +8,7 @@
 * support for reader view tabs
 * free tabs from a session by moving them out of the window
 * option to turn off active sessions
+* favicon sidebar view
 
 ## Other changes
 * tab selector moved from the menu to a tab
