@@ -1,7 +1,8 @@
 [preliminary notes, WIP]
 
 ## Changes
-* one window per session
+* one window per session option (enabled by default, also affects tab tracking)
+* changed single tab restore behavior
 
 ## New features
 * sidebar session search
@@ -14,3 +15,4 @@
 * tab selector moved from the menu to a tab
 * added support for localization (i18n)
 * fixed a bug related to `view-source:` and privileged urls
+* using a new native API to create lazy loaded tabs
