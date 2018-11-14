@@ -25,9 +25,6 @@ This will populate the `dist/js` folder with JavaScript (.js) files.
 If there are problems with Webpack or TypeScript (tsc) try installing them globally:
 `npm install webpack -g` and `npm install typescript -g`
 
-There is currently a problem with `firefox-webext-browser` which will cause the build to fail. 
-There is a temporary fix [here](https://gist.github.com/tim-we/a3f6750fce595343ab786bc149af087e) until [this PR](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/28369) is accepted.
-
 ### Run the extension in Firefox
 It is recommended not use your main Firefox profile for development. Instead you could use [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) or another profile (go to `about:profiles`).
 
