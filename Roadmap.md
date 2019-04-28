@@ -1,4 +1,4 @@
-Features planned for upcoming versions of Tabs Aside:
+Features/changes planned for upcoming versions of Tabs Aside:
 
 - Session search improvements 
 - Tab thumbnails & favicons
