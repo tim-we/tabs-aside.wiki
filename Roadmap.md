@@ -1,12 +1,6 @@
-Features to expect in upcoming Tabs Aside releases:
+Features planned for upcoming versions of Tabs Aside:
 
-* reordering sessions within the sidebar
-* option to disable the new feature loading tabs on select
-* tab thumbnails in sidebar
-* support for contextual identities / containers
-
-Development roadmap:
-
-* migrate code to use TypeScript
-* clean up & simplify code
-* automatic tests
+- Session search improvements 
+- Tab thumbnails & favicons
+- Dark/light theme
+- Configurable keyboard shortcuts
