@@ -29,6 +29,8 @@ Instead you could use [Firefox Developer Edition](https://www.mozilla.org/en-US/
 
 Go to `about:debugging` and click `Load Temporary Add-on` and select `dist/manifest.json`.
 
+If the extension does not seem to work you might have to launch the setup manually. Click `Inspect` in the `about:debugging` page and enter `browser.sidebarAction.setPanel({panel:browser.runtime.getURL("html/setup.html")});` in the console. You can open the sidebar via `Alt + Q`.
+
 ### Development
 
 Run `npm run dev` and `npm run typecheck` to automatically rebuild the parts you change.
