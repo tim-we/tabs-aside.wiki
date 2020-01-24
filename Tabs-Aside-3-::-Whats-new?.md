@@ -14,4 +14,5 @@
 * tab selector moved from the menu to a tab
 * added support for localization (i18n)
 * fixed a bug related to `view-source:` and privileged URLs
-* using a new native API to create lazy loaded tabs
+* using a new native API to for lazy loading tabs
+* improved context menu
