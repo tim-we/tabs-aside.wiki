@@ -1,6 +1,7 @@
 ## Changes
 * one window per session option (enabled by default, also affects tab tracking)
 * changed single tab restore behavior
+* removed tabs selector (will be replaced in the next feature update)
 
 ## New features
 * sidebar session search
