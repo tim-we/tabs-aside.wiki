@@ -5,10 +5,11 @@
 | `storage`   | - | store user settings |
 | `menus`     | - | tab context menu    |
 | `sessions`  | Access recently closed tabs | The sessions API [1] allows to store key/value pairs per tab.<br/>Recently closed tabs are currently not being accessed by this extension. |
-| `cookies`   | ? | Cookie Container support |
+| `cookies`   | ? | Enables the extension to restore tabs in their respective cookie container. |
 
-More about addon permissions [here](https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions).
-Also here: [MDN API permissions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/permissions#API_permissions).
+More information about addon permissions:
+- [for users](https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions).
+- [for developers](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/manifest.json/permissions#API_permissions).
 
 ---
 
