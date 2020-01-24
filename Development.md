@@ -9,8 +9,6 @@ If you have not done this already clone the repository:
 > git clone git@github.com:tim-we/tabs-aside.git
 ```
 
-**(!) Switch to the `typescript` branch.** This is the current development branch and will be merged into the `master` with the release of v3.
-
 ### Install dependencies
 
 Assuming you are in the Tabs Aside root directory (where `package.json` is located):
@@ -29,12 +27,10 @@ Instead you could use [Firefox Developer Edition](https://www.mozilla.org/en-US/
 
 Go to `about:debugging` and click `Load Temporary Add-on` and select `dist/manifest.json`.
 
-If the extension does not seem to work you might have to launch the setup manually. Click `Inspect` in the `about:debugging` page and enter `browser.sidebarAction.setPanel({panel:browser.runtime.getURL("html/setup.html")});` in the console. You can open the sidebar via `Alt + Q`.
-
 ### Development
 
-Run `npm run dev` and `npm run typecheck` to automatically rebuild the parts you change.
-If you change scripts that are part of the background page/script or the locales press `Reload` in the `about:debugging` tab.
+Run `npm run dev` to automatically rebuild the parts you change.
+If you change scripts that are part of the **background page/script** or the **locales** press `Reload` in the `about:debugging` tab.
 
 ### Pack the extension
 To pack the extension into a single file that could be submitted to the addon store run:
