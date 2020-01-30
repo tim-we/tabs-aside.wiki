@@ -14,3 +14,4 @@
 * fixed a bug related to `view-source:` and privileged URLs
 * using a new native API to for lazy loading tabs
 * improved context menu
+* Firefox now automatically chooses the dark or light icon depending on your theme
