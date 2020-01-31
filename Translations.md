@@ -6,6 +6,6 @@ All strings are located in _locales/en/messages.json. Follow the (MDN documentat
 
 There are tools to assist the translation process, e.g. https://github.com/jcbvm/i18n-editor
 
-If you need help with anything do not get in touch:
+If you need help with anything please get in touch:
  - via [Telegram](https://t.me/tabsaside)
  - via [E-Mail](mailto:timw-public@outlook.com)
