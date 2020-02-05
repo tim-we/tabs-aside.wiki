@@ -2,7 +2,7 @@ If you want to participate in the development of Tabs Aside or create your own v
 
 ### Requirements
 Tabs Aside is written in [TypeScript](https://www.typescriptlang.org/) and therefore requires a build step.
-To build Tabs Aside, [Node.js](https://nodejs.org) has to be installed on your machine.
+To build Tabs Aside, [Node.js >=10](https://nodejs.org) has to be installed on your machine.
 
 If you have not done this already clone the repository:
 ```sh
