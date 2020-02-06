@@ -25,7 +25,7 @@ This will populate the `dist` folder with all the files required for the extensi
 It is recommended not use your main Firefox profile for development.
 Instead you could use [Firefox Developer Edition](https://www.mozilla.org/en-US/firefox/developer/) or another profile (go to `about:profiles`).
 
-Go to `about:debugging` and click `Load Temporary Add-on` and select `dist/manifest.json`.
+Go to `about:debugging` > `This Firefox` and click `Load Temporary Add-on` and select `dist/manifest.json`.
 
 ### Development
 
