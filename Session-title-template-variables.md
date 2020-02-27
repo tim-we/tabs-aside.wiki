@@ -1,5 +1,5 @@
 In the Tabs Aside options you can set a custom session title template which will be used for new sessions.
-The template string may contain the following format specifiers:
+The template string may contain the following variables which will be automatically replaced:
 
 | Specifier | Description | Examples |
 | --------- | ----------- | -------- |
